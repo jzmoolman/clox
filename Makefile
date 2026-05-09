@@ -2,7 +2,7 @@ CC=clang
 CFLAGS=-Wall -Wextra -Wpedantic -std=c11 -g
 
 TARGET=main
-SRC=main.c chunk.c memory.c debug.c
+SRC=main.c chunk.c memory.c debug.c value.c
 OBJ=$(SRC:.c=.o)
 
 $(TARGET): $(OBJ)
